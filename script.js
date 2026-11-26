@@ -1,9 +1,9 @@
-// Effetti dinamici del sito. Rispetta chi ha chiesto meno animazioni.
+// Effetti dinamici del sito.
 (function () {
   const ridotte = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.documentElement.classList.add('js');
 
-  /* 1. Comparsa progressiva degli elementi durante lo scorrimento */
+/*Comparsa progressiva degli elementi durante lo scorrimento */
   const daRivelare = document.querySelectorAll(
     '.scheda-info, .slideshow, .intestazione, .cv-profilo, .timeline > li, .riquadro, .banner, .libro, .video, .numero'
   );
@@ -28,7 +28,7 @@
     daRivelare.forEach((el) => osservatore.observe(el));
   }
 
-  /* 2. Contatori animati */
+/*Contatori animati */
   const contatori = document.querySelectorAll('[data-conta]');
   const anima = (el) => {
     const fine = parseInt(el.dataset.conta, 10);
@@ -53,7 +53,7 @@
     contatori.forEach(anima);
   }
 
-  /* 3. Barra di navigazione: ombra allo scorrimento, voce attiva, barra di avanzamento */
+/*Barra di navigazione: ombra allo scorrimento, voce attiva, barra di avanzamento */
   const nav = document.querySelector('.nav');
   const avanzamento = document.querySelector('.avanzamento');
   const suSu = document.querySelector('.torna-su');
@@ -81,7 +81,7 @@
 
   if (suSu) suSu.addEventListener('click', () => window.scrollTo({ top: 0, behavior: ridotte ? 'auto' : 'smooth' }));
 
-  /* 4. Contatore delle visite (servizio gratuito senza registrazione) */
+/*Contatore delle visite (servizio gratuito senza registrazione) */
   const VISITE_PRECEDENTI = 171; // visite già contate dal vecchio sito su Notion
   const boxVisite = document.querySelector('.visite');
   const numVisite = document.getElementById('numero-visite');
@@ -98,40 +98,35 @@
       .catch(() => {}); // se il servizio non risponde, il contatore resta nascosto
   }
 
-  /* 5. Commenti con Giscus.
-     Compilare i quattro valori qui sotto con quelli forniti da https://giscus.app */
+/*Commenti con Giscus */
   const GISCUS = {
-    repo: 'UTENTE/REPOSITORY',     // es. guidodinicola/sito
-    repoId: 'INSERIRE_REPO_ID',
+    repo: 'elisa070405/guidoantoniodinicola',
+    repoId: 'R_kgDOV9X7SA',
     categoria: 'Announcements',
-    categoriaId: 'INSERIRE_CATEGORY_ID'
+    categoriaId: 'DIC_kwDOV9X7SM4DMDNM'
   };
   const contenitore = document.querySelector('.giscus');
   if (contenitore) {
-    if (GISCUS.repoId.startsWith('INSERIRE')) {
-      contenitore.innerHTML = '<p class="commenti-nota">I commenti saranno attivi dopo la configurazione di Giscus (vedi LEGGIMI.md).</p>';
-    } else {
-      const tema = new URL('assets/giscus-tema.css', document.baseURI).href;
-      const s = document.createElement('script');
-      s.src = 'https://giscus.app/client.js';
-      s.async = true;
-      s.crossOrigin = 'anonymous';
-      const attributi = {
-        'data-repo': GISCUS.repo,
-        'data-repo-id': GISCUS.repoId,
-        'data-category': GISCUS.categoria,
-        'data-category-id': GISCUS.categoriaId,
-        'data-mapping': 'pathname',
-        'data-strict': '0',
-        'data-reactions-enabled': '1',
-        'data-emit-metadata': '0',
-        'data-input-position': 'top',
-        'data-theme': tema,
-        'data-lang': 'it',
-        'data-loading': 'lazy'
-      };
-      Object.entries(attributi).forEach(([k, v]) => s.setAttribute(k, v));
-      contenitore.appendChild(s);
-    }
+    const tema = new URL('assets/giscus-tema.css', document.baseURI).href;
+    const s = document.createElement('script');
+    s.src = 'https://giscus.app/client.js';
+    s.async = true;
+    s.crossOrigin = 'anonymous';
+    const attributi = {
+      'data-repo': GISCUS.repo,
+      'data-repo-id': GISCUS.repoId,
+      'data-category': GISCUS.categoria,
+      'data-category-id': GISCUS.categoriaId,
+      'data-mapping': 'pathname',
+      'data-strict': '0',
+      'data-reactions-enabled': '1',
+      'data-emit-metadata': '0',
+      'data-input-position': 'top',
+      'data-theme': tema,
+      'data-lang': 'it',
+      'data-loading': 'lazy'
+    };
+    Object.entries(attributi).forEach(([k, v]) => s.setAttribute(k, v));
+    contenitore.appendChild(s);
   }
 })();
