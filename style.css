@@ -297,6 +297,7 @@ a:hover { color: var(--verde-scuro); text-decoration: underline; text-underline-
 /* ---- Padlet ----*/
 .padlet iframe { height: 640px; background: #f4f4f4; }
 .padlet-link { margin: 12px 0 0; text-align: right; font-size: .92rem; font-weight: 500; }
+.cornice.padlet { width: min(1320px, calc(100vw - 48px)); position: relative; left: 50%; transform: translateX(-50%); }
 @media (max-width: 680px) { .padlet iframe { height: 520px; } }
 
 /* ---- Libri ---- */
