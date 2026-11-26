@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prof. Guido Antonio Di Nicola</title>
+  <meta name="description" content="Sito web del Prof. Guido Antonio Di Nicola: risorse didattiche, pubblicazioni, libri e playlist YouTube.">
+  <link rel="icon" href="assets/icona.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra di navigazione -->
+  <nav class="nav">
+    <div class="avanzamento" aria-hidden="true"></div>
+    <div class="nav-interno">
+      <a href="#inizio" class="nav-marchio">
+        <img src="assets/icona.png" alt="">
+        <span>Prof. G. A. Di Nicola</span>
+      </a>
+      <ul class="nav-link">
+        <li><a href="#contatti">Contatti</a></li>
+        <li><a href="#cve">Curriculum</a></li>
+        <li><a href="#formazione">Formazione</a></li>
+        <li><a href="#libri">Libri</a></li>
+        <li><a href="#playlist">Playlist</a></li>
+        <li><a href="#commenti">Commenti</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Copertina e titolo -->
+  <header class="hero" id="inizio">
+    <div class="hero-cornice"><img src="assets/cover.png" alt="" class="hero-copertina"></div>
+    <div class="contenitore hero-testo">
+      <img src="assets/icona.png" alt="" class="hero-icona">
+      <p class="sopratitolo">Benvenuti!</p>
+      <h1>Sito web del Prof.<br><span>Guido Antonio Di Nicola</span></h1>
+    </div>
+  </header>
+
+  <main class="contenitore">
+
+    <!-- Contatti / slideshow / contenuti -->
+    <section class="intro">
+
+      <article class="scheda-info" id="contatti">
+        <h2 class="etichetta">Contatti</h2>
+        <ul class="contatti">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            <div><span class="contatto-tipo">Email</span><a href="mailto:guidodinicola@gmail.com">guidodinicola@gmail.com</a></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg>
+            <div><span class="contatto-tipo">YouTube</span><a href="https://www.youtube.com/c/GUIDOANTONIODINICOLA" target="_blank" rel="noopener">Guido Antonio Di Nicola</a></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4.5h-3a4 4 0 0 0-4 4V11H7.5v3.5H10V21h3.5v-6.5H16l.8-3.5h-3.3V8.8c0-.5.3-.8.5-.8z" fill="currentColor"/></svg>
+            <div><span class="contatto-tipo">Facebook</span><a href="https://www.facebook.com/guidodinicola" target="_blank" rel="noopener">Guido Antonio Di Nicola</a></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <div><span class="contatto-tipo">Forum tematico</span><a href="https://guidodinicola.forumfree.it/" target="_blank" rel="noopener">Clicca qui</a></div>
+          </li>
+        </ul>
+      </article>
+
+      <figure class="slideshow">
+        <img src="assets/slideshow.gif" alt="Presentazione del Prof. Guido Antonio Di Nicola">
+      </figure>
+
+      <article class="scheda-info">
+        <h2 class="etichetta">Contenuti</h2>
+        <p class="nota">Cliccare sulle diverse voci in elenco per aprire i contenuti.</p>
+
+        <details class="voce-menu">
+          <summary>Risorse digitali</summary>
+          <ul>
+            <li><a href="https://phet.colorado.edu/it/" target="_blank" rel="noopener">Dal web</a></li>
+            <li><a href="https://www.symbaloo.com/mix/risorse-didattiche-qnac" target="_blank" rel="noopener">Autoprodotte</a></li>
+            <li><a href="https://open.spotify.com/show/6XLsArmTvVjFopTA73ZfUD" target="_blank" rel="noopener">Podcasts</a></li>
+          </ul>
+        </details>
+
+        <a class="voce-menu voce-link" href="#formazione">Formazione, pubblicazioni e seminari</a>
+      </article>
+
+    </section>
+
+    <!-- Numeri -->
+    <section class="numeri">
+      <div class="numero"><span class="cifra" data-conta="30" data-suffisso="+">30+</span><span class="didascalia">anni di insegnamento e formazione</span></div>
+      <div class="numero"><span class="cifra" data-conta="3">3</span><span class="didascalia">libri pubblicati</span></div>
+      <div class="numero"><span class="cifra" data-conta="5">5</span><span class="didascalia">playlist didattiche su YouTube</span></div>
+      <div class="numero"><span class="cifra" data-conta="5">5</span><span class="didascalia">commissioni d'Esame di Stato presiedute</span></div>
+    </section>
+
+    <!-- CURRICULUM -->
+    <section class="sezione" id="cve">
+      <div class="intestazione">
+        <p class="sopratitolo">Curriculum</p>
+        <h2>Profilo professionale</h2>
+      </div>
+
+      <div class="cv">
+        <div class="cv-principale">
+          <p class="cv-profilo">Docente e formatore esperto in didattica digitale e innovazione educativa, con oltre trent'anni di esperienza nel sistema scolastico e universitario italiano. Specializzato in progettazione e coordinamento di attività formative, tutoraggio, coaching e implementazione di ambienti digitali per l'apprendimento.</p>
+
+          <h3 class="cv-titolo">Esperienza</h3>
+          <ol class="timeline">
+            <li>
+              <span class="periodo">2019 – 2025</span>
+              <h4>Presidente di Commissione d'Esame di Stato</h4>
+              <p class="ente">Ministero dell'Istruzione e del Merito – USR Abruzzo</p>
+              <ul><li>Coordinamento di commissioni per gli Esami di Stato in diversi istituti della regione.</li><li>Supervisione delle procedure, valutazione delle prove e redazione dei verbali ufficiali.</li></ul>
+            </li>
+            <li>
+              <span class="periodo">2019 – 2025</span>
+              <h4>Docente di ruolo e Animatore Digitale</h4>
+              <p class="ente">Liceo Scientifico "Vitruvio Pollione" – Avezzano (AQ)</p>
+              <ul><li>Responsabile dei laboratori di informatica e del sito istituzionale.</li><li>Referente INVALSI e OCSE-PISA.</li><li>Coordinatore delle Settimane Scientifiche e di progetti di robotica, coding e gamification.</li></ul>
+            </li>
+            <li>
+              <span class="periodo">2009 – 2025</span>
+              <h4>Tutor, Coach e Formatore</h4>
+              <p class="ente">MIUR – INDIRE – USR Abruzzo</p>
+              <ul><li>Formatore e tutor nei piani nazionali di diffusione delle LIM, didattica digitale e Classi 2.0.</li><li>Docente esperto nei corsi di formazione per docenti neoassunti.</li><li>Relatore in seminari regionali su innovazione didattica, coding e metodologie attive.</li><li>Coach per la formazione docenti nei progetti "Cl@ssi 2.0" e "GoldNet Abruzzo".</li></ul>
+            </li>
+            <li>
+              <span class="periodo">2006 – 2019</span>
+              <h4>Docente di Matematica e Fisica – Coordinatore dipartimentale</h4>
+              <p class="ente">I.T.I.S. "E. Majorana" – Avezzano (AQ)</p>
+              <ul><li>Coordinatore di dipartimento e progettista di percorsi STEM e PON.</li><li>Animatore digitale e referente di progetti innovativi (Innovascuola, DigiScuola).</li><li>Formatore e tutor in percorsi di aggiornamento MIUR e piani di formazione docenti.</li></ul>
+            </li>
+            <li>
+              <span class="periodo">2009 – 2010</span>
+              <h4>Relatore e docente esperto</h4>
+              <p class="ente">Università "G. D'Annunzio" – Chieti-Pescara</p>
+              <ul><li>Seminari sui "Laboratori didattici Web 2.0" e sull'uso delle tecnologie nella formazione universitaria.</li></ul>
+            </li>
+            <li>
+              <span class="periodo">2007 – 2010</span>
+              <h4>Docente a contratto</h4>
+              <p class="ente">Università degli Studi dell'Aquila – Facoltà di Ingegneria</p>
+              <ul><li>Corsi propedeutici di Analisi Matematica per gli studenti del primo anno.</li><li>Sviluppo e utilizzo di strumenti digitali per la didattica scientifica.</li></ul>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="cv-laterale">
+          <div class="riquadro scarica">
+            <h3>Scarica il curriculum</h3>
+            <a class="file" href="assets/cv-1.pdf" download="CV_Guido_Antonio_Di_Nicola.pdf">
+              <span class="file-icona">PDF</span>
+              <span class="file-testo"><strong>Curriculum sintetico</strong><small>3 pagine</small></span>
+              <span class="file-freccia" aria-hidden="true">↓</span>
+            </a>
+            <a class="file" href="assets/cve-dicembre-2025.pdf" download="CVE_Guido_Antonio_Di_Nicola_dicembre_2025.pdf">
+              <span class="file-icona">PDF</span>
+              <span class="file-testo"><strong>Curriculum Vitae Europeo completo</strong><small>Aggiornato a dicembre 2025 · 20 pagine</small></span>
+              <span class="file-freccia" aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <div class="riquadro">
+            <h3>Formazione</h3>
+            <dl class="elenco">
+              <dt>1983 – 1989</dt><dd>Laurea in Matematica a indirizzo informatico<br><small>Università degli Studi dell'Aquila</small></dd>
+              <dt>1990</dt><dd>Vincitore di concorso a cattedre e abilitazione all'insegnamento della Matematica</dd>
+              <dt>2018</dt><dd>Digital Expert Innovator (Erasmus+ KA1)<br><small>Relatore a Piatra Neamț, Romania</small></dd>
+            </dl>
+          </div>
+
+          <div class="riquadro">
+            <h3>Competenze</h3>
+            <dl class="elenco">
+              <dt>Piattaforme e-learning</dt><dd>Moodle, Edulab, Second Life, GSuite for Education</dd>
+              <dt>Progettazione didattica</dt><dd>LIM, GeoGebra, Scratch, Arduino, C++, mBot</dd>
+              <dt>Coding e robotica educativa</dt><dd>Coding, robotica educativa, gamification e ambienti virtuali</dd>
+              <dt>Competenze trasversali</dt><dd>Leadership educativa, tutoraggio, gestione di progetti, formazione docenti</dd>
+            </dl>
+          </div>
+
+          <div class="riquadro">
+            <h3>Riconoscimenti</h3>
+            <ul class="punti">
+              <li>Vincitore e coordinatore di progetti premiati nelle fasi provinciali e regionali del concorso MIUR "Progetti di Innovazione Digitale" (2018–2021).</li>
+              <li>Docente progettista e coordinatore premiato a livello regionale per progetti STEM e digitali.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Formazione, pubblicazioni e seminari -->
+    <section class="sezione" id="formazione">
+      <div class="intestazione">
+        <p class="sopratitolo">Attività</p>
+        <h2>Formazione, pubblicazioni e seminari</h2>
+      </div>
+      <a class="banner" href="https://padlet.com/guidodinicola/seminari-e-pubblicazioni-gaxc2jyvwscyywvp" target="_blank" rel="noopener">
+        <div>
+          <h3>Archivio di seminari e pubblicazioni</h3>
+          <p>Materiali, interventi e pubblicazioni raccolti nella bacheca dedicata.</p>
+        </div>
+        <span class="bottone">Apri la bacheca →</span>
+      </a>
+    </section>
+
+    <!-- Libri -->
+    <section class="sezione" id="libri">
+      <div class="intestazione">
+        <p class="sopratitolo">Pubblicazioni</p>
+        <h2>Libri</h2>
+      </div>
+      <div class="libri">
+        <article class="libro">
+          <a class="libro-copertina" href="https://www.scribaepub.it/reader/29029/0" target="_blank" rel="noopener"><img src="https://www.scribaepub.it/data/ebook/29029/cover.jpg" alt="Copertina di PNRR FUTURA – La Scuola di Domani" loading="lazy"></a>
+          <div class="libro-testo">
+            <span class="tag rosso">E-book</span>
+            <h3>PNRR FUTURA – La Scuola di Domani</h3>
+            <p>Raccolta di risorse e attività didattiche: attività con GeoGebra e Scratch, storyboard, linee del tempo e mappe concettuali, esercizi in chiave ludica, strumenti di verifica, un podcast sui limiti e appendici sulle risorse web.</p>
+            <a class="bottone" href="https://www.scribaepub.it/reader/29029/0" target="_blank" rel="noopener">Leggi l'e-book</a>
+          </div>
+        </article>
+        <article class="libro">
+          <a class="libro-copertina" href="https://www.lulu.com/shop/guido-antonio-di-nicola/matematica-in-sl-fare-di-un-teorema-una-lezione-immersiva/paperback/product-1dgn82vp.html" target="_blank" rel="noopener"><img src="https://assets.lulu.com/cover_thumbs/1/d/1dgn82vp-front-shortedge-384.jpg" alt="Copertina di MATEMATICA IN SL" loading="lazy"></a>
+          <div class="libro-testo">
+            <span class="tag giallo">Libro cartaceo</span>
+            <h3>MATEMATICA IN SL: Fare di un Teorema una lezione immersiva</h3>
+            <p class="meta">2019 · 100 pagine</p>
+            <p>Come insegnare il teorema di Pitagora con le nuove tecnologie: fogli dinamici, test ludici di verifica, dimostrazioni empiriche e visive e riferimenti storici, in un ambiente virtuale immersivo esplorato tramite avatar.</p>
+            <a class="bottone" href="https://www.lulu.com/shop/guido-antonio-di-nicola/matematica-in-sl-fare-di-un-teorema-una-lezione-immersiva/paperback/product-1dgn82vp.html" target="_blank" rel="noopener">Acquista su Lulu</a>
+          </div>
+        </article>
+        <article class="libro">
+          <a class="libro-copertina" href="https://www.lulu.com/shop/guido-antonio-di-nicola/analisi-matematica-altro/paperback/product-e7wkdgm.html" target="_blank" rel="noopener"><img src="https://assets.lulu.com/cover_thumbs/e/7/e7wkdgm-front-shortedge-384.jpg" alt="Copertina di ANALISI MATEMATICA &amp; altro" loading="lazy"></a>
+          <div class="libro-testo">
+            <span class="tag giallo">Libro cartaceo</span>
+            <h3>ANALISI MATEMATICA &amp; altro</h3>
+            <p class="meta">2025 · 49 pagine</p>
+            <p>Compendio di formulari e procedimenti di Analisi I, Analisi II e Algebra lineare.</p>
+            <a class="bottone" href="https://www.lulu.com/shop/guido-antonio-di-nicola/analisi-matematica-altro/paperback/product-e7wkdgm.html" target="_blank" rel="noopener">Acquista su Lulu</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Playlist YouTube -->
+    <section class="sezione" id="playlist">
+      <div class="intestazione intestazione-riga">
+        <div>
+          <p class="sopratitolo">Video</p>
+          <h2>Playlist YouTube</h2>
+        </div>
+        <a class="link-canale" href="https://www.youtube.com/c/GUIDOANTONIODINICOLA" target="_blank" rel="noopener">Vai al canale →</a>
+      </div>
+      <div class="video-griglia">
+        <a class="video" href="https://www.youtube.com/playlist?list=PLHYem_liB9lBrYGOTb5NkIDHAl4GSvlW3" target="_blank" rel="noopener">
+          <div class="video-miniatura"><img src="https://i.ytimg.com/vi/j1jrN3-4CTk/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span><span class="badge">Playlist</span></div>
+          <h3>Matematica in DAD</h3>
+        </a>
+        <a class="video" href="https://www.youtube.com/playlist?list=PLHYem_liB9lCgjHp1of8r0KNFRr35lhD5" target="_blank" rel="noopener">
+          <div class="video-miniatura"><img src="https://i.ytimg.com/vi/n_Z_mVHGIbc/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span><span class="badge">Playlist</span></div>
+          <h3>Fisica in DAD</h3>
+        </a>
+        <a class="video" href="https://www.youtube.com/playlist?list=PLHYem_liB9lCPrZG5gV-cVULGS0GRfto4" target="_blank" rel="noopener">
+          <div class="video-miniatura"><img src="https://i.ytimg.com/vi/eFzBBYl79hA/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span><span class="badge">Playlist</span></div>
+          <h3>Settimana Scientifica 2021</h3>
+        </a>
+        <a class="video" href="https://www.youtube.com/playlist?list=PLHYem_liB9lBWQ2PS_JnL9Nbo5oUvW08f" target="_blank" rel="noopener">
+          <div class="video-miniatura"><img src="https://i.ytimg.com/vi/HcS2vNOlg8Y/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span><span class="badge">Playlist</span></div>
+          <h3>Attività Didattica Innovativa</h3>
+        </a>
+        <a class="video" href="https://www.youtube.com/playlist?list=PLHYem_liB9lBLQ5KpjI6_jfNr5-snzwnj" target="_blank" rel="noopener">
+          <div class="video-miniatura"><img src="https://i.ytimg.com/vi/Y3lbJX2-laA/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span><span class="badge">Playlist</span></div>
+          <h3>Lezioni a Distanza</h3>
+        </a>
+      </div>
+    </section>
+
+    <!-- Commenti -->
+    <section class="sezione" id="commenti">
+      <div class="intestazione">
+        <p class="sopratitolo">Il vostro parere</p>
+        <h2>Commenti</h2>
+      </div>
+      <div class="riquadro commenti">
+        <p class="commenti-nota">Per lasciare un commento è necessario accedere con un account GitHub.</p>
+        <div class="giscus"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="piede">
+    <div class="contenitore piede-interno">
+      <div>
+        <p class="piede-nome">Prof. Guido Antonio Di Nicola</p>
+        <a href="mailto:guidodinicola@gmail.com">guidodinicola@gmail.com</a>
+      </div>
+      <p class="visite" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        <span><strong id="numero-visite">–</strong> visite</span>
+      </p>
+      <ul>
+        <li><a href="https://www.youtube.com/c/GUIDOANTONIODINICOLA" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.facebook.com/guidodinicola" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://guidodinicola.forumfree.it/" target="_blank" rel="noopener">Forum</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="torna-su" aria-label="Torna su">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

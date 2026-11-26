@@ -1,0 +1,25 @@
+/* Tema dei commenti Giscus coordinato con il sito (verde) */
+@import url("https://giscus.app/themes/light.css");
+
+main {
+  --color-canvas-default: #ffffff;
+  --color-canvas-subtle: #f6f9f5;
+  --color-canvas-inset: #f6f9f5;
+  --color-border-default: #e3e8e1;
+  --color-border-muted: #edf3ec;
+  --color-fg-default: #2b2a26;
+  --color-fg-muted: #6f6e69;
+  --color-accent-fg: #448361;
+  --color-accent-emphasis: #448361;
+  --color-accent-muted: rgba(68, 131, 97, .4);
+  --color-accent-subtle: #edf3ec;
+  --color-btn-primary-bg: #448361;
+  --color-btn-primary-border: #448361;
+  --color-btn-primary-hover-bg: #24543c;
+  --color-btn-primary-hover-border: #24543c;
+  --color-btn-primary-text: #ffffff;
+  --color-btn-primary-disabled-bg: #9cc0aa;
+  --color-btn-primary-disabled-border: #9cc0aa;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+.gsc-comment-box, .gsc-comment > div { border-radius: 12px !important; }
