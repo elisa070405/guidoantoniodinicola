@@ -294,20 +294,10 @@ a:hover { color: var(--verde-scuro); text-decoration: underline; text-underline-
 .punti li { margin: 6px 0; }
 .punti li::marker { color: var(--verde); }
 
-/* ---- Banner Padlet ---- */
-.banner {
-  display: flex; align-items: center; justify-content: space-between; gap: 24px;
-  padding: 30px 34px;
-  border-radius: var(--raggio);
-  background: linear-gradient(120deg, var(--verde-scuro), var(--verde));
-  color: #fff;
-  box-shadow: var(--ombra);
-}
-.banner:hover { color: #fff; text-decoration: none; }
-.banner h3 { margin: 0 0 4px; font-family: var(--serif); font-weight: 500; font-size: 1.45rem; }
-.banner p { margin: 0; color: #dbe9da; }
-.banner .bottone { background: #fff; color: var(--verde-scuro); }
-.banner:hover .bottone { background: var(--verde-chiaro); }
+/* ---- Padlet ----*/
+.padlet iframe { height: 640px; background: #f4f4f4; }
+.padlet-link { margin: 12px 0 0; text-align: right; font-size: .92rem; font-weight: 500; }
+@media (max-width: 680px) { .padlet iframe { height: 520px; } }
 
 /* ---- Libri ---- */
 .libri { display: grid; gap: 24px; }
