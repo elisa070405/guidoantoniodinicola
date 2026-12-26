@@ -3,23 +3,23 @@
 
 main {
   --color-canvas-default: #ffffff;
-  --color-canvas-subtle: #f8f2ea;
-  --color-canvas-inset: #f8f2ea;
-  --color-border-default: #e4dccf;
-  --color-border-muted: #e3e6d6;
-  --color-fg-default: #2e3640;
-  --color-fg-muted: #4f6a85;
-  --color-accent-fg: #5e6b40;
-  --color-accent-emphasis: #5e6b40;
-  --color-accent-muted: rgba(94, 107, 64, .4);
-  --color-accent-subtle: #e3e6d6;
-  --color-btn-primary-bg: #5e6b40;
-  --color-btn-primary-border: #5e6b40;
-  --color-btn-primary-hover-bg: #3d464f;
-  --color-btn-primary-hover-border: #3d464f;
+  --color-canvas-subtle: #f2f9f4;
+  --color-canvas-inset: #f2f9f4;
+  --color-border-default: #cfe7d6;
+  --color-border-muted: #e1f3e6;
+  --color-fg-default: #24302a;
+  --color-fg-muted: #55655c;
+  --color-accent-fg: #15803d;
+  --color-accent-emphasis: #15803d;
+  --color-accent-muted: rgba(21, 128, 61, .4);
+  --color-accent-subtle: #e1f3e6;
+  --color-btn-primary-bg: #15803d;
+  --color-btn-primary-border: #15803d;
+  --color-btn-primary-hover-bg: #0c5c30;
+  --color-btn-primary-hover-border: #0c5c30;
   --color-btn-primary-text: #ffffff;
-  --color-btn-primary-disabled-bg: #b9c0a6;
-  --color-btn-primary-disabled-border: #b9c0a6;
+  --color-btn-primary-disabled-bg: #9fd0ae;
+  --color-btn-primary-disabled-border: #9fd0ae;
   font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 .gsc-comment-box, .gsc-comment > div { border-radius: 12px !important; }
